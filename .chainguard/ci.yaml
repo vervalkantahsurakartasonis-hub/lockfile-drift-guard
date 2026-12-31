@@ -1,0 +1,14 @@
+version: 1
+environment:
+  packages: [nodejs-22]
+checks:
+  lockfile-drift:
+    description: >-
+      Fails the pull request when a package.json and its lockfile disagree:
+      a dependency added to the manifest but missing from the lockfile, a
+      lockfile entry without a resolved URL or integrity hash, multiple
+      lockfiles in one directory, or dependencies with no lockfile at all.
+      Zero dependencies, no network access. Passes on repositories with
+      no package.json.
+    cmd: node tools/lockfile-drift-guard.mjs
+    timeout: 2m

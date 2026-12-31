@@ -1,0 +1,1 @@
+{"description":"Chainguard Check that fails PRs where package.json and its lockfile disagree","license":"MIT","name":"lockfile-drift-guard","private":true,"scripts":{"check":"node tools/lockfile-drift-guard.mjs","test":"node --test test/guard.test.mjs"},"version":"1.0.0"}

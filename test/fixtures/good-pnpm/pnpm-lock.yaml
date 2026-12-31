@@ -1,0 +1,10 @@
+lockfileVersion: '9.0'
+importers:
+  .:
+    dependencies:
+      left-pad:
+        specifier: 1.3.0
+        version: 1.3.0
+packages:
+  left-pad@1.3.0:
+    resolution: {integrity: sha512-XI5MPzVN2T1rPrcTbYDMHsVFp+CNYw1CYg6p4C1MC97kZPy/a2QPH5fP7QbAHEtPPCjFdtFHgKciR+WJ3vZlQ==}
